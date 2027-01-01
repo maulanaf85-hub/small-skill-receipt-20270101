@@ -20,6 +20,13 @@ with `python3 -P -s main.py`. The live add-on body is in `main.py` behind
 `--live` for anyone who wants to send the same skill again with their own
 key.
 
+## Install
+
+Copy `skill/one-shift-a-week/` into your coding CLI's skills folder. It
+runs on Fridays, or when you say "do a shift". Say "stop the shifts" and
+it stops; nothing of yours is ever sent, and joining a company waits for
+your yes if that is what you chose before the first shift.
+
 ## Status
 
 The sponsor's reader was exhausted on 2027-01-01 and returns at midnight
